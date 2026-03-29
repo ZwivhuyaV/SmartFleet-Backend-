@@ -1,0 +1,12 @@
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\bin\Debug\net8.0\SmartFleet.Domain.deps.json
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\bin\Debug\net8.0\SmartFleet.Domain.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\bin\Debug\net8.0\SmartFleet.Domain.pdb
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.AssemblyInfoInputs.cache
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.AssemblyInfo.cs
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.csproj.CoreCompileInputs.cache
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\refint\SmartFleet.Domain.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.pdb
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\ref\SmartFleet.Domain.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Domain\obj\Debug\net8.0\SmartFleet.Domain.csproj.AssemblyReference.cache

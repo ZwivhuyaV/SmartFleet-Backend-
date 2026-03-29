@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "HZrzgRsoJhyxXdXDtDfPwUuDFda7jsoNlEjc8ZqFRfU=",
+  "Source": "SmartFleet.Api",
+  "BasePath": "_content/SmartFleet.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

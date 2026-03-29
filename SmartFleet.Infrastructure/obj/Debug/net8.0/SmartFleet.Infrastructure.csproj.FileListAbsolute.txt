@@ -1,0 +1,15 @@
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\bin\Debug\net8.0\SmartFleet.Infrastructure.deps.json
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\bin\Debug\net8.0\SmartFleet.Infrastructure.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\bin\Debug\net8.0\SmartFleet.Infrastructure.pdb
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\bin\Debug\net8.0\SmartFleet.Domain.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\bin\Debug\net8.0\SmartFleet.Domain.pdb
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.AssemblyInfo.cs
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFle.C73BBFA3.Up2Date
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\refint\SmartFleet.Infrastructure.dll
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\SmartFleet.Infrastructure.pdb
+C:\Users\morganv\Documents\Projects\SmartFleet.Api\SmartFleet.Infrastructure\obj\Debug\net8.0\ref\SmartFleet.Infrastructure.dll
